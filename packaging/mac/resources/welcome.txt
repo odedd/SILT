@@ -1,0 +1,9 @@
+SILT is a lo-fi channel strip: noise, drive, tone, squash, crush, wobble and speaker, with one AGE macro over the lot.
+
+This installer can add:
+
+  - the VST3 plug-in
+  - the Audio Unit
+  - the standalone app
+
+Choose which on the next screens. Runs on Apple Silicon and Intel Macs, macOS 12 or later. Your DAW may need to rescan its plug-ins afterwards.

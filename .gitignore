@@ -6,3 +6,7 @@ node_modules/
 dist/
 build/
 .claude/settings.local.json
+build-tests/
+build-universal/
+dist/
+build-windows/

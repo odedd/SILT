@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>SILT @VERSION@</title>
+    <welcome file="welcome.txt"/>
+    <options customize="always" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+    <volume-check>
+        <allowed-os-versions><os-version min="12.0"/></allowed-os-versions>
+    </volume-check>
+    <choices-outline>
+        <line choice="vst3"/>
+        <line choice="au"/>
+        <line choice="app"/>
+    </choices-outline>
+    <choice id="vst3" title="VST3 plug-in" description="Installs SILT.vst3 in /Library/Audio/Plug-Ins/VST3 (Ableton Live, Cubase, Reaper, Studio One, Bitwig).">
+        <pkg-ref id="com.classplugin.silt.vst3"/>
+    </choice>
+    <choice id="au" title="Audio Unit" description="Installs SILT.component in /Library/Audio/Plug-Ins/Components (Logic Pro, GarageBand, MainStage).">
+        <pkg-ref id="com.classplugin.silt.au"/>
+    </choice>
+    <choice id="app" title="Standalone app" description="Installs SILT.app in /Applications.">
+        <pkg-ref id="com.classplugin.silt.app"/>
+    </choice>
+    <pkg-ref id="com.classplugin.silt.vst3" version="@VERSION@">vst3.pkg</pkg-ref>
+    <pkg-ref id="com.classplugin.silt.au" version="@VERSION@">au.pkg</pkg-ref>
+    <pkg-ref id="com.classplugin.silt.app" version="@VERSION@">app.pkg</pkg-ref>
+</installer-gui-script>
